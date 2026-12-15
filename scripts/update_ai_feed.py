@@ -35,8 +35,9 @@ AI_KEYWORDS = re.compile(
     r"ai|llm|mcp|model\s+context\s+protocol|langchain|llamaindex|langgraph|"
     r"openai|anthropic|claude|gemini|deepseek|transformers|huggingface|"
     r"vllm|ollama|litellm|autogen|crewai|gradio|chromadb|torch|pytorch|"
-    r"ray|dify|n8n|open-webui|comfyui|guardrail|agent|copilot|"
-    r"chrome|chromium|browser"
+    r"dify|n8n|open-webui|comfyui|guardrail|copilot|"
+    r"ai\s+agent|coding\s+agent|autonomous\s+agent|browser\s+agent|computer[- ]use|"
+    r"chrome|chromium"
     r")\b",
     re.IGNORECASE,
 )

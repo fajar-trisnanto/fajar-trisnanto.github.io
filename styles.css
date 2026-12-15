@@ -538,6 +538,16 @@ a {
   background-color: var(--bg-surface-hover);
 }
 
+.card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-subtle);
+  display: block;
+}
+
 .card-meta {
   display: flex;
   align-items: center;
@@ -574,8 +584,13 @@ a {
   color: var(--ink-muted);
 }
 
-.card-footer span:last-child {
+a.card-footer span:last-child {
   color: var(--crimson-light);
+}
+
+div.card-footer span:last-child {
+  color: var(--ink-muted);
+  font-weight: 500;
 }
 
 /* Practical Skills Cards */
