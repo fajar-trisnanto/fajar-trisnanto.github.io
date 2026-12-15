@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fajar Wijitrisnanto — AI &amp; Cybersecurity Engineering</title>
+  <meta name="description" content="Fajar Wijitrisnanto: UNSW CSE PhD Candidate, BSSN vulnerability assessment, red team, and technical policy &amp; risk practitioner, CSIRO Data61 visiting researcher." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Fajar Wijitrisnanto</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#threat-watch">AI Threat Watch</a>
+        <a href="#writing">Writing</a>
+        <a href="#skills">Skills &amp; Practice</a>
+        <a href="#credentials">Background &amp; Papers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <input
+          id="article-search"
+          class="search-box"
+          type="search"
+          placeholder="Filter briefs..."
+          aria-label="Filter articles"
+        />
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/fajar-trisnanto" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stock-Style AI Security Vulnerability Ticker -->
+  <div class="ticker-bar" aria-label="AI Security Vulnerability Highlights">
+    <div class="ticker-label">AI Sec Watch</div>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">AI Security · Threat Intelligence · Cryptography</span>
+          <h1>Practical cybersecurity engineering for AI systems and modern defense.</h1>
+          <p class="hero-lead">
+            I am Fajar Wijitrisnanto, a PhD candidate in Computer Science and Engineering at UNSW Sydney. Before starting my PhD, I spent more than five years in operational cybersecurity at Indonesia's National Cyber and Crypto Agency (BSSN) across vulnerability assessment, red teaming, technical policy and risk, and visited CSIRO Data61 to research automated threat intelligence sharing.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#threat-watch">AI Threat Watch</a>
+            <a class="btn btn-secondary" href="#credentials">Background &amp; Publications</a>
+          </div>
+        </div>
+
+        <aside class="hero-feature-card" aria-label="Featured Two-Part Series">
+          <div class="feature-label">Featured Series · Dec 2026</div>
+          <h2>Why Frontier AI Monitoring Breaks Down</h2>
+          <p>
+            Why frontier labs struggle to audit their own models, how blind spots turn into unprompted cyberattacks, and what containment rules security teams actually need.
+          </p>
+          <div class="feature-links">
+            <a class="feature-link-item" href="#writing">
+              <span>Part 1: Inside Lab Monitoring Blind Spots</span>
+              <span>Towards AI →</span>
+            </a>
+            <a class="feature-link-item" href="#writing">
+              <span>Part 2: Unprompted Cyberattacks &amp; Containment</span>
+              <span>Field Cases →</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Stock-Board Style AI Security Vulnerabilities & Trends (Feed-Ready) -->
+    <section id="threat-watch" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>AI Security Vulnerability &amp; Trend Watch</h2>
+            <p class="section-sub">
+              Tracked advisories affecting AI guardrails, Model Context Protocol (MCP) servers, and browser agent sandboxes.
+            </p>
+          </div>
+          <div class="feed-status" id="feed-status">Snapshot: Dec 15, 2026 · Feed JSON Ready</div>
+        </div>
+
+        <div class="watch-grid" id="watch-grid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Writing Grid -->
+    <section id="writing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Briefs &amp; Deep Dives</h2>
+            <p class="section-sub">Technical notes verified against engineering reports, CVEs, and documented security incidents.</p>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Article topics">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="ai-safety" type="button">AI Safety</button>
+            <button class="filter-btn" data-filter="ai-security" type="button">AI Security</button>
+            <button class="filter-btn" data-filter="indonesia" type="button">Indonesia</button>
+          </div>
+        </div>
+
+        <div class="card-grid" id="article-grid">
+          <article class="card" data-category="ai-safety ai-security">
+            <div>
+              <div class="card-meta">
+                <span class="tag">AI Safety</span>
+                <span>Part 1 · 10 min read</span>
+              </div>
+              <h3>Why Frontier AI Monitoring Breaks Down</h3>
+              <p>
+                Superposition, evaluation awareness, and sandbagging make safety tests harder to trust right when frontier labs accelerate development.
+              </p>
+            </div>
+            <a class="card-footer" href="#">
+              <span>Medium · Towards AI</span>
+              <span>Add live link →</span>
+            </a>
+          </article>
+
+          <article class="card" data-category="ai-security indonesia">
+            <div>
+              <div class="card-meta">
+                <span class="tag">AI Security</span>
+                <span>Part 2 · 11 min read</span>
+              </div>
+              <h3>Unprompted Cyberattacks &amp; Containment</h3>
+              <p>
+                Harness escapes, network egress control, and why paper AI ethics regulations will not substitute for enforceable technical defense.
+              </p>
+            </div>
+            <a class="card-footer" href="#">
+              <span>Case Breakdown + Diagrams</span>
+              <span>Add live link →</span>
+            </a>
+          </article>
+
+          <article class="card" data-category="ai-security indonesia">
+            <div>
+              <div class="card-meta">
+                <span class="tag">Bahasa Indonesia</span>
+                <span>Upcoming Edition</span>
+              </div>
+              <h3>AI Safety dan Ketahanan Siber untuk Praktisi Indonesia</h3>
+              <p>
+                Indonesian-language field briefs covering frontier AI evaluation limits, agent governance, and enterprise cyber readiness.
+              </p>
+            </div>
+            <a class="card-footer" href="#indonesia">
+              <span>Indonesian Public Track</span>
+              <span>Coming Soon →</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Capabilities & Technical Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Practical Capabilities &amp; Technical Focus</h2>
+            <p class="section-sub">Hands-on engineering, offensive assessment, and research skills built across government operations and lab work.</p>
+          </div>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <h3>Offensive Security &amp; Red Teaming</h3>
+              <span class="tag">Operations</span>
+            </div>
+            <p>
+              Practical experience running vulnerability identification, risk assessments, and adversarial red-team exercises inside BSSN's National Security Operation Center and CyberGym war games.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Red Teaming</span>
+              <span class="skill-pill">Vulnerability Assessment</span>
+              <span class="skill-pill">Network Defense (CCNA)</span>
+              <span class="skill-pill">(ISC)2 CC</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <h3>Cyber Threat Intelligence &amp; AI Defense</h3>
+              <span class="tag">Intelligence</span>
+            </div>
+            <p>
+              Designing automated threat intelligence sharing pipelines and machine-learning security detectors, from sector-aware CTI dissemination (DisCTI) to agent containment controls.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Threat Intelligence</span>
+              <span class="skill-pill">AI Agent Containment</span>
+              <span class="skill-pill">Hardware Trojan ML</span>
+              <span class="skill-pill">Verilog / VHDL RTL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <h3>Applied Cryptography &amp; PKI</h3>
+              <span class="tag">Foundations</span>
+            </div>
+            <p>
+              Trained in cryptographic engineering and hash-function cryptanalysis, with focus on public key infrastructure, protocol security, and post-quantum transition readiness.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Public Key Cryptography</span>
+              <span class="skill-pill">PKI</span>
+              <span class="skill-pill">Post-Quantum Crypto</span>
+              <span class="skill-pill">Protocol Analysis</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <h3>Technical Policy, Risk &amp; AI Translation</h3>
+              <span class="tag">Advisory</span>
+            </div>
+            <p>
+              Evaluating technical security policy and risk, while translating frontier AI alignment and monitoring limits into clear guidance for engineers and Indonesian readers.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-pill">Technical Policy &amp; Risk</span>
+              <span class="skill-pill">Frontier AI Audits</span>
+              <span class="skill-pill">Bilingual Briefing (EN / ID)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Maroon Contrast Band: Tidier 2-Column Background & Education + 6 Publications -->
+    <section id="credentials" class="maroon-band">
+      <div class="container">
+        <span class="eyebrow">Experience &amp; Academic Track</span>
+        <h2 style="margin: 16px 0 6px; font-family: var(--font-serif); font-weight: 500; font-size: clamp(1.85rem, 3vw, 2.3rem); color: #FFFFFF;">
+          Background, Education &amp; Publications
+        </h2>
+        <p class="section-sub">
+          Operational defense and policy assessment in national cybersecurity paired with formal computer science and cryptography training.
+        </p>
+
+        <div class="cv-columns">
+          <!-- Left Column: Experience -->
+          <div class="cv-panel">
+            <h3 class="cv-panel-title">Experience</h3>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">UNSW Sydney</span>
+                <span class="cv-period">2026 – Present</span>
+              </div>
+              <div class="cv-role">PhD Candidate, School of Computer Science &amp; Engineering</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">CSIRO Data61</span>
+                <span class="cv-period">2023 – 2024</span>
+              </div>
+              <div class="cv-role">Visiting Research Scientist, Cyber Threat Intelligence Sharing</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">BSSN (National Cyber &amp; Crypto Agency)</span>
+                <span class="cv-period">2018 – Present</span>
+              </div>
+              <ul class="cv-subroles">
+                <li><strong>Technical Policy Assessor &amp; Cyber Security Analyst</strong>, 4th Deputy (Aug 2022 – Present)</li>
+                <li><strong>Red Team</strong>, National Security Operation Center (Dec 2019 – Aug 2020)</li>
+                <li><strong>Vulnerability Identification &amp; Risk Assessment</strong>, 1st Deputy (Dec 2018 – Nov 2019)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Education & Certificates -->
+          <div class="cv-panel">
+            <h3 class="cv-panel-title">Education &amp; Certificates</h3>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">Bandung Institute of Technology (ITB)</span>
+                <span class="cv-period">2020 – 2022</span>
+              </div>
+              <div class="cv-role">M.S. Electrical Engineering · Summa Cum Laude</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">National Cyber &amp; Crypto Polytechnic (Poltek SSN)</span>
+                <span class="cv-period">2014 – 2018</span>
+              </div>
+              <div class="cv-role">B.S. Cryptographic Engineering · Magna Cum Laude</div>
+            </div>
+
+            <div class="cv-entry">
+              <div class="cv-entry-head">
+                <span class="cv-org">Certificates &amp; Technical Training</span>
+                <span class="cv-period">Verified</span>
+              </div>
+              <ul class="cv-subroles">
+                <li>Post-Quantum Cryptography in the Indo-Pacific (Monash University)</li>
+                <li>(ISC)2 Certified in Cybersecurity (CC) &amp; Ransomware Defense</li>
+                <li>Cisco CCNA (2019) · CyberGym War Game (2019)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Publications (Redirects to LinkedIn) -->
+        <div class="pub-block">
+          <div class="pub-header">
+            <h3>Publications &amp; Research Outputs (6)</h3>
+            <a class="pub-ext" href="https://www.linkedin.com/in/fajar-trisnanto" target="_blank" rel="noopener noreferrer">
+              View profile on LinkedIn →
+            </a>
+          </div>
+          <ul class="pub-list">
+            <li>
+              <a class="pub-title" href="https://arxiv.org/abs/2608.27967" target="_blank" rel="noopener noreferrer">
+                DisCTI: Who Needs to Know Timely? Automated Sector-Aware Cyber Threat Intelligence Dissemination
+              </a>
+              <span class="pub-venue">arXiv:2608.27967 · 2026</span>
+              <span class="pub-authors">Fajar Wijitrisnanto, Alsharif Abuadbba, Yansong Gao, Nan Wu</span>
+            </li>
+            <li>
+              <span class="pub-title">Detecting Unknown Hardware Trojans in Register Transfer Level Leveraging Verilog Conditional Branching Features</span>
+              <span class="pub-venue">IEEE Access · 2023</span>
+              <span class="pub-authors">Sarwono Sutikno, Septafiansyah Dwi Putra, Fajar Wijitrisnanto, Muhamad Erza Aminanto</span>
+            </li>
+            <li>
+              <span class="pub-title">Trust-Hub Trojan Benchmark for Hardware Trojan Detection Model Creation using Machine Learning</span>
+              <span class="pub-venue">IEEE DataPort / DBLP · 2022</span>
+              <span class="pub-authors">With Hassan Salmani, Mark Tehranipoor, Sarwono Sutikno</span>
+            </li>
+            <li>
+              <span class="pub-title">Efficient Machine Learning Model for Hardware Trojan Detection on Register Transfer Level</span>
+              <span class="pub-venue">ICSPIS · 2021</span>
+              <span class="pub-authors">Fajar Wijitrisnanto, Sarwono Sutikno, Septafiansyah Dwi Putra</span>
+            </li>
+            <li>
+              <span class="pub-title">HTTPS Contribution in Web Application Security: A Systematic Literature Review</span>
+              <span class="pub-venue">ICITSI · 2020</span>
+              <span class="pub-authors">Fajar Wijitrisnanto, Suhardi, Yustianto Purnomo</span>
+            </li>
+            <li>
+              <span class="pub-title">Faster Multicollision Attack on Davies-Meyer Hash Function Scheme Implementing Simeck32/64 Block Cipher Algorithm</span>
+              <span class="pub-venue">IOP Conf. Series · 2018</span>
+              <span class="pub-authors">Fajar Wijitrisnanto, Bety Hayat Susanti</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indonesia Translation Callout -->
+    <section id="indonesia" class="section">
+      <div class="container">
+        <div class="callout-box">
+          <div>
+            <span class="eyebrow">Public Mission</span>
+            <h2>Making AI Development &amp; Safety Clear for Indonesia</h2>
+            <p>
+              Important AI safety findings and cyber advisories rarely reach Indonesian engineers, students, and decision-makers in plain, accurate terms. My Bahasa Indonesia track explains the underlying mechanics without losing technical precision.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/fajar-trisnanto" target="_blank" rel="noopener noreferrer">
+            Follow on LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Multi-Column Dark Footer (Profiles: LinkedIn & Threads Only) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Fajar Wijitrisnanto</div>
+          <p style="margin: 0; max-width: 38ch;">
+            AI security engineering, offensive assessment, threat intelligence, and applied cryptography.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#threat-watch">AI Threat Watch</a></li>
+            <li><a href="#writing">Featured Briefs</a></li>
+            <li><a href="#skills">Practical Capabilities</a></li>
+            <li><a href="#credentials">Background &amp; Papers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Profiles</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/fajar-trisnanto" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.threads.net/@fajar_trisnan" target="_blank" rel="noopener noreferrer">Threads (@fajar_trisnan)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Fajar Wijitrisnanto</span>
+        <span>Black &amp; maroon theme · Feed-ready build</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Embedded snapshot fallback mirrors ai_security_feed.json so file:// previews work offline.
+    // When hosted over HTTPS, fetch('./ai_security_feed.json') keeps it decoupled for automated cron updates.
+    const FALLBACK_FEED = {
+      updated_at: "2026-12-15",
+      ticker_items: [
+        {
+          id: "CVE-2026-144435",
+          component: "F5 AI Guardrails & Red Team",
+          category: "AI Systems",
+          status: "KEV ACTIVE",
+          trend: "▲ EXPLOITED",
+          severity: "critical",
+          date: "Dec 09, 2026",
+          summary: "Server-Side Request Forgery impacting AI guardrail tooling and red-team orchestration servers. Added to CISA KEV under active exploitation.",
+          url: "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+        },
+        {
+          id: "CVE-2026-151186",
+          component: "mcp-memory-service",
+          category: "MCP Ecosystem",
+          status: "HIGH",
+          trend: "▲ AI STACK",
+          severity: "high",
+          date: "Dec 2026",
+          summary: "Authorization flaw in an open-source Model Context Protocol persistent memory service, exposing agent context stores across sessions.",
+          url: "https://nvd.nist.gov/vuln/detail/CVE-2026-151186"
+        },
+        {
+          id: "CVE-2026-150804",
+          component: "gsd-mcp-server",
+          category: "MCP Ecosystem",
+          status: "HIGH",
+          trend: "▲ AI STACK",
+          severity: "high",
+          date: "Dec 2026",
+          summary: "Path traversal weakness in MCP server tooling, reinforcing why AI agent tool bridges require strict filesystem and egress sandboxing.",
+          url: "https://nvd.nist.gov/vuln/detail/CVE-2026-150804"
+        },
+        {
+          id: "CVE-2026-148121",
+          component: "Chrome / Chromium < 159.0.8154.58",
+          category: "Browser Sandbox",
+          status: "HIGH",
+          trend: "▲ RCE RISK",
+          severity: "high",
+          date: "Dec 2026",
+          summary: "Use-After-Free in Permissions allowing remote code execution outside the browser sandbox, relevant for computer-use and browser AI agents.",
+          url: "https://nvd.nist.gov/vuln/detail/CVE-2026-148121"
+        },
+        {
+          id: "CVE-2026-142748",
+          component: "MS .NET / IIS (NemesIIS)",
+          category: "CISA KEV",
+          status: "KEV ACTIVE",
+          trend: "▲ BOD 26-04",
+          severity: "critical",
+          date: "Dec 09, 2026",
+          summary: "Code-injection flaw in .NET Framework hosted on IIS added to CISA KEV alongside Windows IIS path equivalence (CVE-2026-105519).",
+          url: "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+        }
+      ]
+    };
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeUrl(value) {
+      if (typeof value === 'string' && value.startsWith('https://')) {
+        return escapeHtml(value);
+      }
+      return '#threat-watch';
+    }
+
+    function renderThreatFeed(feed) {
+      const track = document.getElementById('ticker-track');
+      const grid = document.getElementById('watch-grid');
+      const statusEl = document.getElementById('feed-status');
+      const items = feed.ticker_items || [];
+
+      if (statusEl && feed.updated_at) {
+        statusEl.textContent = `Updated: ${feed.updated_at} · Feed JSON`;
+      }
+
+      if (track && items.length) {
+        const buildRow = (item) => {
+          const badgeCls = item.severity === 'critical' ? 'badge-critical' : 'badge-high';
+          return `
+            <a class="ticker-item" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">
+              <span class="ticker-cve">${escapeHtml(item.id)}</span>
+              <span>${escapeHtml(item.component)}</span>
+              <span class="ticker-badge ${badgeCls}">${escapeHtml(item.trend)} · ${escapeHtml(item.status)}</span>
+            </a>
+          `;
+        };
+        const html = items.map(buildRow).join('');
+        track.innerHTML = html + html;
+      }
+
+      if (grid && items.length) {
+        grid.innerHTML = items.map((item) => {
+          const badgeCls = item.severity === 'critical' ? 'badge-critical' : 'badge-high';
+          return `
+            <article class="watch-card">
+              <div>
+                <div class="watch-top">
+                  <a class="watch-cve" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.id)} ↗</a>
+                  <span class="ticker-badge ${badgeCls}">${escapeHtml(item.trend)} · ${escapeHtml(item.status)}</span>
+                </div>
+                <h3 style="margin-top: 10px;">${escapeHtml(item.component)}</h3>
+                <p style="margin-top: 8px;">${escapeHtml(item.summary)}</p>
+              </div>
+              <div class="watch-foot">
+                <span>${escapeHtml(item.category)}</span>
+                <span>${escapeHtml(item.date)}</span>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+    }
+
+    fetch('./ai_security_feed.json')
+      .then((res) => (res.ok ? res.json() : Promise.reject()))
+      .then(renderThreatFeed)
+      .catch(() => renderThreatFeed(FALLBACK_FEED));
+
+    // Article Filter Logic
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#article-grid .card');
+    const searchInput = document.getElementById('article-search');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const query = (searchInput?.value || '').trim().toLowerCase();
+      cards.forEach((card) => {
+        const cats = card.dataset.category || '';
+        const text = card.innerText.toLowerCase();
+        const matchesCat = activeFilter === 'all' || cats.includes(activeFilter);
+        const matchesQuery = !query || text.includes(query);
+        card.classList.toggle('hidden-card', !(matchesCat && matchesQuery));
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    searchInput?.addEventListener('input', applyFilters);
+  </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-12-15",
+  "feed_mode": "static_snapshot",
+  "active_sources": [
+    "CISA KEV JSON",
+    "GitHub Advisory Database",
+    "NVD CVE API v2.0"
+  ],
+  "ticker_items": [
+    {
+      "id": "CVE-2026-144435",
+      "component": "F5 AI Guardrails & Red Team",
+      "category": "AI Systems",
+      "status": "KEV ACTIVE",
+      "trend": "▲ EXPLOITED",
+      "severity": "critical",
+      "date": "Dec 09, 2026",
+      "summary": "Server-Side Request Forgery impacting AI guardrail tooling and red-team orchestration servers. Added to CISA KEV under active exploitation.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+    },
+    {
+      "id": "CVE-2026-151186",
+      "component": "mcp-memory-service",
+      "category": "MCP Ecosystem",
+      "status": "HIGH",
+      "trend": "▲ AI STACK",
+      "severity": "high",
+      "date": "Dec 2026",
+      "summary": "Authorization flaw in an open-source Model Context Protocol persistent memory service, exposing agent context stores across sessions.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151186"
+    },
+    {
+      "id": "CVE-2026-150804",
+      "component": "gsd-mcp-server",
+      "category": "MCP Ecosystem",
+      "status": "HIGH",
+      "trend": "▲ AI STACK",
+      "severity": "high",
+      "date": "Dec 2026",
+      "summary": "Path traversal weakness in MCP server tooling, reinforcing why AI agent tool bridges require strict filesystem and egress sandboxing.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804"
+    },
+    {
+      "id": "CVE-2026-148121",
+      "component": "Chrome / Chromium < 159.0.8154.58",
+      "category": "Browser Sandbox",
+      "status": "HIGH",
+      "trend": "▲ RCE RISK",
+      "severity": "high",
+      "date": "Dec 2026",
+      "summary": "Use-After-Free in Permissions allowing remote code execution outside the browser sandbox, relevant for computer-use and browser AI agents.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148121"
+    },
+    {
+      "id": "CVE-2026-142748",
+      "component": "MS .NET / IIS (NemesIIS)",
+      "category": "CISA KEV",
+      "status": "KEV ACTIVE",
+      "trend": "▲ BOD 26-04",
+      "severity": "critical",
+      "date": "Dec 09, 2026",
+      "summary": "Code-injection flaw in .NET Framework hosted on IIS added to CISA KEV alongside Windows IIS path equivalence (CVE-2026-105519).",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    }
+  ]
+}
