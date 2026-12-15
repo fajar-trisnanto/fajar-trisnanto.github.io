@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-15",
-  "feed_mode": "static_snapshot",
+  "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
     "GitHub Advisory Database",
@@ -8,59 +8,70 @@
   ],
   "ticker_items": [
     {
+      "id": "CVE-2026-136858",
+      "component": "JetBrains TeamCity",
+      "category": "AI Systems",
+      "status": "KEV ACTIVE",
+      "trend": "▲ EXPLOITED",
+      "severity": "critical",
+      "date": "Dec 10, 2026",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
       "id": "CVE-2026-144435",
-      "component": "F5 AI Guardrails & Red Team",
+      "component": "F5 AI Guardrails and Red Team",
       "category": "AI Systems",
       "status": "KEV ACTIVE",
       "trend": "▲ EXPLOITED",
       "severity": "critical",
       "date": "Dec 09, 2026",
-      "summary": "Server-Side Request Forgery impacting AI guardrail tooling and red-team orchestration servers. Added to CISA KEV under active exploitation.",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated...",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
     },
     {
-      "id": "CVE-2026-151186",
-      "component": "mcp-memory-service",
-      "category": "MCP Ecosystem",
-      "status": "HIGH",
-      "trend": "▲ AI STACK",
-      "severity": "high",
-      "date": "Dec 2026",
-      "summary": "Authorization flaw in an open-source Model Context Protocol persistent memory service, exposing agent context stores across sessions.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151186"
-    },
-    {
-      "id": "CVE-2026-150804",
-      "component": "gsd-mcp-server",
-      "category": "MCP Ecosystem",
-      "status": "HIGH",
-      "trend": "▲ AI STACK",
-      "severity": "high",
-      "date": "Dec 2026",
-      "summary": "Path traversal weakness in MCP server tooling, reinforcing why AI agent tool bridges require strict filesystem and egress sandboxing.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804"
-    },
-    {
-      "id": "CVE-2026-148121",
-      "component": "Chrome / Chromium < 159.0.8154.58",
-      "category": "Browser Sandbox",
-      "status": "HIGH",
-      "trend": "▲ RCE RISK",
-      "severity": "high",
-      "date": "Dec 2026",
-      "summary": "Use-After-Free in Permissions allowing remote code execution outside the browser sandbox, relevant for computer-use and browser AI agents.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148121"
-    },
-    {
-      "id": "CVE-2026-142748",
-      "component": "MS .NET / IIS (NemesIIS)",
-      "category": "CISA KEV",
+      "id": "CVE-2026-40217",
+      "component": "BerriAI LiteLLM",
+      "category": "AI Systems",
       "status": "KEV ACTIVE",
-      "trend": "▲ BOD 26-04",
+      "trend": "▲ EXPLOITED",
       "severity": "critical",
-      "date": "Dec 09, 2026",
-      "summary": "Code-injection flaw in .NET Framework hosted on IIS added to CISA KEV alongside Windows IIS path equivalence (CVE-2026-105519).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+      "date": "Nov 18, 2026",
+      "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
+    },
+    {
+      "id": "CVE-2026-115731",
+      "component": "Perforce Puppet Enterprise",
+      "category": "AI Systems",
+      "status": "KEV ACTIVE",
+      "trend": "▲ EXPLOITED",
+      "severity": "critical",
+      "date": "Nov 17, 2026",
+      "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731"
+    },
+    {
+      "id": "CVE-2026-95858",
+      "component": "@circleci/mcp-server-circleci",
+      "category": "MCP Ecosystem",
+      "status": "CRITICAL",
+      "trend": "▲ AI STACK",
+      "severity": "critical",
+      "date": "Dec 11, 2026",
+      "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+    },
+    {
+      "id": "GHSA-x7w9-v9f4-288p",
+      "component": "convex",
+      "category": "AI Systems",
+      "status": "HIGH",
+      "trend": "▲ AI STACK",
+      "severity": "high",
+      "date": "Dec 14, 2026",
+      "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
     }
   ]
 }
