@@ -8,6 +8,17 @@
   ],
   "ticker_items": [
     {
+      "id": "CVE-2024-3157",
+      "component": "Google Chromium",
+      "category": "Browser Sandbox",
+      "status": "KEV ACTIVE",
+      "trend": "▲ EXPLOITED",
+      "severity": "critical",
+      "date": "Dec 16, 2026",
+      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+    },
+    {
       "id": "CVE-2026-144435",
       "component": "F5 AI Guardrails and Red Team",
       "category": "AI Systems",
@@ -52,26 +63,15 @@
       "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
     },
     {
-      "id": "GHSA-3jf7-33vc-hgf4",
-      "component": "network-ai",
-      "category": "MCP Ecosystem",
-      "status": "HIGH",
-      "trend": "▲ AI STACK",
-      "severity": "high",
-      "date": "Dec 15, 2026",
-      "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
-    },
-    {
-      "id": "GHSA-p8mc-r577-q897",
-      "component": "convex",
+      "id": "CVE-2026-59719",
+      "component": "vllm",
       "category": "AI Systems",
       "status": "HIGH",
       "trend": "▲ AI STACK",
       "severity": "high",
-      "date": "Dec 12, 2026",
-      "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+      "date": "Dec 16, 2026",
+      "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
     }
   ]
 }
