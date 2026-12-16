@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
@@ -7,17 +7,6 @@
     "NVD CVE API v2.0"
   ],
   "ticker_items": [
-    {
-      "id": "CVE-2026-136858",
-      "component": "JetBrains TeamCity",
-      "category": "AI Systems",
-      "status": "KEV ACTIVE",
-      "trend": "▲ EXPLOITED",
-      "severity": "critical",
-      "date": "Dec 10, 2026",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
-    },
     {
       "id": "CVE-2026-144435",
       "component": "F5 AI Guardrails and Red Team",
@@ -41,15 +30,15 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     },
     {
-      "id": "CVE-2026-115731",
-      "component": "Perforce Puppet Enterprise",
-      "category": "AI Systems",
+      "id": "CVE-2026-125350",
+      "component": "Google Chromium",
+      "category": "Browser Sandbox",
       "status": "KEV ACTIVE",
       "trend": "▲ EXPLOITED",
       "severity": "critical",
-      "date": "Nov 17, 2026",
-      "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731"
+      "date": "Nov 10, 2026",
+      "summary": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
     },
     {
       "id": "CVE-2026-95858",
@@ -63,15 +52,26 @@
       "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
     },
     {
-      "id": "GHSA-x7w9-v9f4-288p",
+      "id": "GHSA-3jf7-33vc-hgf4",
+      "component": "network-ai",
+      "category": "MCP Ecosystem",
+      "status": "HIGH",
+      "trend": "▲ AI STACK",
+      "severity": "high",
+      "date": "Dec 15, 2026",
+      "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+    },
+    {
+      "id": "GHSA-p8mc-r577-q897",
       "component": "convex",
       "category": "AI Systems",
       "status": "HIGH",
       "trend": "▲ AI STACK",
       "severity": "high",
-      "date": "Dec 14, 2026",
-      "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
+      "date": "Dec 12, 2026",
+      "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897"
     }
   ]
 }
