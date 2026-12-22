@@ -8,6 +8,17 @@
   ],
   "ticker_items": [
     {
+      "id": "CVE-2026-138442",
+      "component": "ServiceNow ServiceNow AI Platform",
+      "category": "CISA KEV",
+      "status": "KEV ACTIVE",
+      "trend": "▲ EXPLOITED",
+      "severity": "critical",
+      "date": "Dec 22, 2026",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
       "id": "CVE-2024-3157",
       "component": "Google Chromium",
       "category": "Browser Sandbox",
@@ -41,37 +52,26 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     },
     {
-      "id": "CVE-2026-125350",
-      "component": "Google Chromium",
-      "category": "Browser Sandbox",
-      "status": "KEV ACTIVE",
-      "trend": "▲ EXPLOITED",
-      "severity": "critical",
-      "date": "Nov 10, 2026",
-      "summary": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
-    },
-    {
-      "id": "CVE-2026-59719",
-      "component": "vllm",
+      "id": "CVE-2026-136185",
+      "component": "AI Guardrails Advisory (CVE-2026-136185)",
       "category": "AI Systems",
       "status": "HIGH",
-      "trend": "▲ AI STACK",
+      "trend": "▲ CVE",
       "severity": "high",
-      "date": "Dec 16, 2026",
-      "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
-      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
+      "date": "Nov 24, 2026",
+      "summary": "Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests....",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136185"
     },
     {
-      "id": "GHSA-3jf7-33vc-hgf4",
-      "component": "network-ai",
+      "id": "CVE-2026-130007",
+      "component": "MCP Advisory (CVE-2026-130007)",
       "category": "MCP Ecosystem",
       "status": "HIGH",
-      "trend": "▲ AI STACK",
+      "trend": "▲ CVE",
       "severity": "high",
-      "date": "Dec 15, 2026",
-      "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+      "date": "Nov 18, 2026",
+      "summary": "k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol. Prior to 1.1.0, SERVER_MODE defaults to SSE, with the listener on 0.0.0.0:8080, but main.go creates the SSE server without an...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130007"
     }
   ]
 }
