@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
@@ -52,26 +52,26 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     },
     {
-      "id": "CVE-2026-136185",
-      "component": "AI Guardrails Advisory (CVE-2026-136185)",
-      "category": "AI Systems",
-      "status": "HIGH",
-      "trend": "▲ CVE",
-      "severity": "high",
-      "date": "Nov 24, 2026",
-      "summary": "Prismor before 1.57.0 contains a wildcard CORS misconfiguration and missing authentication in its local HTTP API that allows remote attackers to overwrite security policies via cross-origin requests....",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136185"
-    },
-    {
-      "id": "CVE-2026-130007",
-      "component": "MCP Advisory (CVE-2026-130007)",
+      "id": "CVE-2026-102343",
+      "component": "chrome-devtools-axi",
       "category": "MCP Ecosystem",
       "status": "HIGH",
-      "trend": "▲ CVE",
+      "trend": "▲ AI STACK",
       "severity": "high",
-      "date": "Nov 18, 2026",
-      "summary": "k8s-mcp-server manages Kubernetes clusters through the Model Context Protocol. Prior to 1.1.0, SERVER_MODE defaults to SSE, with the listener on 0.0.0.0:8080, but main.go creates the SSE server without an...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130007"
+      "date": "Dec 22, 2026",
+      "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+      "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
+    },
+    {
+      "id": "CVE-2026-85735",
+      "component": "mcp-shell-server",
+      "category": "MCP Ecosystem",
+      "status": "HIGH",
+      "trend": "▲ AI STACK",
+      "severity": "high",
+      "date": "Dec 22, 2026",
+      "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
     }
   ]
 }
