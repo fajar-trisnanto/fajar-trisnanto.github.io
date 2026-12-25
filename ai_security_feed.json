@@ -3,8 +3,7 @@
   "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
-    "GitHub Advisory Database",
-    "NVD CVE API v2.0"
+    "GitHub Advisory Database"
   ],
   "ticker_items": [
     {
