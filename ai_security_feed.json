@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
-    "GitHub Advisory Database"
+    "GitHub Advisory Database",
+    "NVD CVE API v2.0"
   ],
   "ticker_items": [
     {
@@ -51,6 +52,17 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     },
     {
+      "id": "CVE-2026-77359",
+      "component": "MCP Advisory (CVE-2026-77359)",
+      "category": "MCP Ecosystem",
+      "status": "CRITICAL",
+      "trend": "▲ CVE",
+      "severity": "critical",
+      "date": "Nov 19, 2026",
+      "summary": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77359"
+    },
+    {
       "id": "CVE-2026-102343",
       "component": "chrome-devtools-axi",
       "category": "MCP Ecosystem",
@@ -60,17 +72,6 @@
       "date": "Dec 22, 2026",
       "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
       "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
-    },
-    {
-      "id": "CVE-2026-85735",
-      "component": "mcp-shell-server",
-      "category": "MCP Ecosystem",
-      "status": "HIGH",
-      "trend": "▲ AI STACK",
-      "severity": "high",
-      "date": "Dec 22, 2026",
-      "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
     }
   ]
 }
