@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "feed_mode": "automated_github_actions",
   "active_sources": [
     "CISA KEV JSON",
@@ -63,15 +63,15 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77359"
     },
     {
-      "id": "CVE-2026-161164",
+      "id": "CVE-2026-161286",
       "component": "node-forge",
       "category": "AI Package",
       "status": "HIGH",
       "trend": "▲ AI STACK",
       "severity": "high",
-      "date": "Dec 28, 2026",
-      "summary": "Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr"
+      "date": "Dec 30, 2026",
+      "summary": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+      "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p"
     }
   ]
 }
